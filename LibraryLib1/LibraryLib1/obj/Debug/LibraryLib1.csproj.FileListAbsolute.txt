@@ -1,0 +1,6 @@
+C:\Users\Huawei\Desktop\УП\LibraryLib1\LibraryLib1\bin\Debug\LibraryLib1.dll
+C:\Users\Huawei\Desktop\УП\LibraryLib1\LibraryLib1\bin\Debug\LibraryLib1.pdb
+C:\Users\Huawei\Desktop\УП\LibraryLib1\LibraryLib1\obj\Debug\LibraryLib1.csproj.AssemblyReference.cache
+C:\Users\Huawei\Desktop\УП\LibraryLib1\LibraryLib1\obj\Debug\LibraryLib1.csproj.CoreCompileInputs.cache
+C:\Users\Huawei\Desktop\УП\LibraryLib1\LibraryLib1\obj\Debug\LibraryLib1.dll
+C:\Users\Huawei\Desktop\УП\LibraryLib1\LibraryLib1\obj\Debug\LibraryLib1.pdb
